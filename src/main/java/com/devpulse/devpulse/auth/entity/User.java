@@ -1,4 +1,4 @@
-package com.devpulse.devpulse.auth.service.entity;
+package com.devpulse.devpulse.auth.entity;
 
 import jakarta.persistence.Entity;
 import lombok.Getter;
