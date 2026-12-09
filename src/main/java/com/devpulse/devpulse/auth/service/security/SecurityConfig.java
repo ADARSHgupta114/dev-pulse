@@ -1,0 +1,4 @@
+package com.devpulse.devpulse.auth.service.security;
+
+public class SecurityConfig {
+}
