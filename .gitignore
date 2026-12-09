@@ -19,8 +19,7 @@ target/
 *.iws
 *.iml
 *.ipr
-.env.*
-!.env.dev
+.env.dev
 !.env.prod.example
 
 ### NetBeans ###
