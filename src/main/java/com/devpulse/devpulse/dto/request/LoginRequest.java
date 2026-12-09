@@ -1,0 +1,4 @@
+package com.devpulse.devpulse.dto.request;
+
+public class LoginRequest {
+}
