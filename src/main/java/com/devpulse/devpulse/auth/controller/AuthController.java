@@ -21,7 +21,7 @@ public class AuthController {
     public ResponseEntity<UserSummaryResponse> register(@RequestBody RegisterRequest request) {
             return ResponseEntity.status(HttpStatus.CREATED).body(authService.register(request));
     }
-    @PatchMapping("/users/{id}")
+    @PutMapping("/users/{id}")
     public ResponseEntity<UserSummaryResponse> updateUser(
             @PathVariable UUID id,
             @RequestBody RegisterRequest request
