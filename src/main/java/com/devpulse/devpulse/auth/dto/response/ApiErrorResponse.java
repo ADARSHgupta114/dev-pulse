@@ -1,4 +1,11 @@
 package com.devpulse.devpulse.auth.dto.response;
 
-public class ApiErrorResponse {
-}
+import java.time.OffsetDateTime;
+
+public record ApiErrorResponse(
+        OffsetDateTime timestamp,
+        int status,
+        String error,
+        String message,
+        String path
+) {}
