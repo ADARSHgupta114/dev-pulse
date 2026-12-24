@@ -3,6 +3,7 @@ package com.devpulse.devpulse.auth.entity;
 import jakarta.persistence.*;
 import lombok.*;
 import org.hibernate.annotations.CreationTimestamp;
+import org.hibernate.annotations.ColumnTransformer;
 
 import java.time.OffsetDateTime;
 import java.util.UUID;
@@ -38,6 +39,7 @@ public class RefreshToken {
     private String deviceName;
 
     @Column(name = "ip_address", columnDefinition = "inet")
+    @ColumnTransformer(read = "CAST(ip_address AS text)", write = "CAST(? AS inet)")
     private String ipAddress;
 
     @Column(name = "expires_at", nullable = false)

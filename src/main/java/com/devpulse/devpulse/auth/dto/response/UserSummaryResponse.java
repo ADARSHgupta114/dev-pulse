@@ -3,8 +3,7 @@ package com.devpulse.devpulse.auth.dto.response;
 import java.util.UUID;
 
 public record UserSummaryResponse(
-        UUID id,
-        String email,
+        UUID id, String email,
         String displayName,
         String avatarUrl,
         boolean isGuest,
